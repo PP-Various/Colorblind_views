@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Colorblind views">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00696E"/>
+      <stop offset="100%" stop-color="#0B4F52"/>
+    </linearGradient>
+    <clipPath id="eyeClip">
+      <path d="M96 256 C144 166, 368 166, 416 256 C368 346, 144 346, 96 256 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <g clip-path="url(#eyeClip)">
+    <rect x="80" y="140" width="118" height="232" fill="#9CF1F6"/>
+    <rect x="198" y="140" width="116" height="232" fill="#F4FBFB"/>
+    <rect x="314" y="140" width="118" height="232" fill="#D2E4FF"/>
+  </g>
+  <path d="M96 256 C144 166, 368 166, 416 256 C368 346, 144 346, 96 256 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="56" fill="#002022"/>
+  <circle cx="256" cy="256" r="26" fill="#83D4D8"/>
+  <circle cx="272" cy="240" r="10" fill="#FFFFFF"/>
+</svg>

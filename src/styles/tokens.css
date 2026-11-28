@@ -1,0 +1,249 @@
+/* ============================================================================
+ * Colorblind views — Material 3 Expressive Design Tokens
+ * Teal カラースキーム（ライト/ダーク × 標準/高コントラスト）
+ * すべての UI カラーはこの CSS カスタムプロパティ（ロール）経由で参照する
+ * ============================================================================ */
+
+:root {
+  color-scheme: light dark;
+
+  /* --- Typography --- */
+  --md-ref-typeface-brand: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  --md-ref-typeface-plain: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  --md-sys-typescale-headline-small: 400 24px/32px var(--md-ref-typeface-brand);
+  --md-sys-typescale-title-large: 500 22px/28px var(--md-ref-typeface-brand);
+  --md-sys-typescale-title-medium: 600 16px/24px var(--md-ref-typeface-plain);
+  --md-sys-typescale-title-small: 500 14px/20px var(--md-ref-typeface-plain);
+  --md-sys-typescale-body-large: 400 16px/24px var(--md-ref-typeface-plain);
+  --md-sys-typescale-body-medium: 400 14px/20px var(--md-ref-typeface-plain);
+  --md-sys-typescale-body-small: 400 12px/16px var(--md-ref-typeface-plain);
+  --md-sys-typescale-label-large: 500 14px/20px var(--md-ref-typeface-plain);
+  --md-sys-typescale-label-medium: 500 12px/16px var(--md-ref-typeface-plain);
+  --md-sys-typescale-label-small: 500 11px/16px var(--md-ref-typeface-plain);
+
+  /* --- Shape (M3 Expressive) --- */
+  --md-sys-shape-corner-none: 0px;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 20px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* --- Motion (MotionScheme.expressive) --- */
+  --md-sys-motion-spring-fast-spatial: cubic-bezier(0.38, 1.21, 0.22, 1);
+  --md-sys-motion-spring-default-spatial: cubic-bezier(0.34, 1.32, 0.32, 1);
+  --md-sys-motion-spring-slow-spatial: cubic-bezier(0.32, 1.24, 0.3, 1);
+  --md-sys-motion-spring-fast-effects: cubic-bezier(0.31, 0.94, 0.34, 1);
+  --md-sys-motion-spring-default-effects: cubic-bezier(0.34, 0.8, 0.34, 1);
+  --md-sys-motion-duration-short: 180ms;
+  --md-sys-motion-duration-medium: 320ms;
+  --md-sys-motion-duration-long: 460ms;
+
+  /* --- Elevation --- */
+  --md-sys-elevation-level1: 0 1px 2px rgba(0, 0, 0, 0.14), 0 1px 3px 1px rgba(0, 0, 0, 0.08);
+  --md-sys-elevation-level2: 0 2px 6px 2px rgba(0, 0, 0, 0.14), 0 1px 2px rgba(0, 0, 0, 0.18);
+
+  /* --- Layout --- */
+  --app-max-width: 480px;
+  --app-padding-inline: 16px;
+  --top-bar-height: 64px;
+  --nav-bar-height: 80px;
+}
+
+/* ============================================================================
+ * 1. 標準コントラスト — ライトスキーム（既定）
+ * ============================================================================ */
+:root,
+:root[data-theme='light'][data-contrast='standard'] {
+  color-scheme: light;
+  --md-sys-color-primary: #00696e;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #9cf1f6;
+  --md-sys-color-on-primary-container: #002022;
+
+  --md-sys-color-secondary: #4d6263;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #cce8e9;
+  --md-sys-color-on-secondary-container: #051f20;
+
+  --md-sys-color-tertiary: #3b5f8c;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #d2e4ff;
+  --md-sys-color-on-tertiary-container: #001c3b;
+
+  --md-sys-color-surface: #f4fbfb;
+  --md-sys-color-surface-dim: #d5dbdb;
+  --md-sys-color-surface-bright: #f4fbfb;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #eef5f5;
+  --md-sys-color-surface-container: #e8efef;
+  --md-sys-color-surface-container-high: #e2eaea;
+  --md-sys-color-surface-container-highest: #dde4e4;
+
+  --md-sys-color-on-surface: #161d1d;
+  --md-sys-color-on-surface-variant: #3f4948;
+  --md-sys-color-outline: #6f7979;
+  --md-sys-color-outline-variant: #bec8c8;
+
+  --md-sys-color-inverse-surface: #2b3232;
+  --md-sys-color-inverse-on-surface: #ecf2f2;
+  --md-sys-color-inverse-primary: #80d5da;
+
+  --md-sys-color-error: #b3261e;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #f9dedc;
+  --md-sys-color-on-error-container: #410e0b;
+
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-background: var(--md-sys-color-surface);
+  --md-sys-color-on-background: var(--md-sys-color-on-surface);
+}
+
+/* ============================================================================
+ * 2. 標準コントラスト — ダークスキーム
+ * ============================================================================ */
+:root[data-theme='dark'][data-contrast='standard'] {
+  color-scheme: dark;
+  --md-sys-color-primary: #83d4d8;
+  --md-sys-color-on-primary: #063639;
+  --md-sys-color-primary-container: #0b4f52;
+  --md-sys-color-on-primary-container: #9ff0f5;
+
+  --md-sys-color-secondary: #b3cbcc;
+  --md-sys-color-on-secondary: #1e3536;
+  --md-sys-color-secondary-container: #354a4c;
+  --md-sys-color-on-secondary-container: #cfe7e8;
+
+  --md-sys-color-tertiary: #adc8e8;
+  --md-sys-color-on-tertiary: #16324d;
+  --md-sys-color-tertiary-container: #38485a;
+  --md-sys-color-on-tertiary-container: #d3e4fa;
+
+  --md-sys-color-surface: #0d1515;
+  --md-sys-color-surface-dim: #0d1515;
+  --md-sys-color-surface-bright: #333b3b;
+  --md-sys-color-surface-container-lowest: #081010;
+  --md-sys-color-surface-container-low: #161d1d;
+  --md-sys-color-surface-container: #1a2121;
+  --md-sys-color-surface-container-high: #252b2b;
+  --md-sys-color-surface-container-highest: #2f3636;
+
+  --md-sys-color-on-surface: #dce4e4;
+  --md-sys-color-on-surface-variant: #b7cacb;
+  --md-sys-color-outline: #819495;
+  --md-sys-color-outline-variant: #394a4b;
+
+  --md-sys-color-inverse-surface: #dce4e4;
+  --md-sys-color-inverse-on-surface: #2b3232;
+  --md-sys-color-inverse-primary: #00696e;
+
+  --md-sys-color-error: #f2b8b5;
+  --md-sys-color-on-error: #601410;
+  --md-sys-color-error-container: #8c1d18;
+  --md-sys-color-on-error-container: #f9dedc;
+
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-background: var(--md-sys-color-surface);
+  --md-sys-color-on-background: var(--md-sys-color-on-surface);
+}
+
+/* ============================================================================
+ * 3. 高コントラスト — ライトスキーム
+ * ============================================================================ */
+:root[data-theme='light'][data-contrast='high'] {
+  color-scheme: light;
+  --md-sys-color-primary: #063639;
+  --md-sys-color-on-primary: #fdffff;
+  --md-sys-color-primary-container: #0b4f52;
+  --md-sys-color-on-primary-container: #fdffff;
+
+  --md-sys-color-secondary: #1f3435;
+  --md-sys-color-on-secondary: #feffff;
+  --md-sys-color-secondary-container: #354a4c;
+  --md-sys-color-on-secondary-container: #feffff;
+
+  --md-sys-color-tertiary: #233345;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #38485a;
+  --md-sys-color-on-tertiary-container: #ffffff;
+
+  --md-sys-color-surface: #f2fbfb;
+  --md-sys-color-surface-dim: #d2dada;
+  --md-sys-color-surface-bright: #f2fbfb;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #edf5f6;
+  --md-sys-color-surface-container: #e7eff0;
+  --md-sys-color-surface-container-high: #e1eaea;
+  --md-sys-color-surface-container-highest: #dce4e4;
+
+  --md-sys-color-on-surface: #000000;
+  --md-sys-color-on-surface-variant: #0e1e1f;
+  --md-sys-color-outline: #233334;
+  --md-sys-color-outline-variant: #233334;
+
+  --md-sys-color-inverse-surface: #2b3232;
+  --md-sys-color-inverse-on-surface: #eaf2f3;
+  --md-sys-color-inverse-primary: #83d4d8;
+
+  --md-sys-color-error: #b3261e;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #f9dedc;
+  --md-sys-color-on-error-container: #410e0b;
+
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-background: var(--md-sys-color-surface);
+  --md-sys-color-on-background: var(--md-sys-color-on-surface);
+}
+
+/* ============================================================================
+ * 4. 高コントラスト — ダークスキーム
+ * ============================================================================ */
+:root[data-theme='dark'][data-contrast='high'] {
+  color-scheme: dark;
+  --md-sys-color-primary: #bffcff;
+  --md-sys-color-on-primary: #000000;
+  --md-sys-color-primary-container: #83d4d8;
+  --md-sys-color-on-primary-container: #000000;
+
+  --md-sys-color-secondary: #ddf5f7;
+  --md-sys-color-on-secondary: #000000;
+  --md-sys-color-secondary-container: #b3cbcc;
+  --md-sys-color-on-secondary-container: #000000;
+
+  --md-sys-color-tertiary: #d5e6fc;
+  --md-sys-color-on-tertiary: #000001;
+  --md-sys-color-tertiary-container: #b7c8de;
+  --md-sys-color-on-tertiary-container: #000001;
+
+  --md-sys-color-surface: #0d1515;
+  --md-sys-color-surface-dim: #0d1515;
+  --md-sys-color-surface-bright: #333b3b;
+  --md-sys-color-surface-container-lowest: #081010;
+  --md-sys-color-surface-container-low: #161d1d;
+  --md-sys-color-surface-container: #1a2121;
+  --md-sys-color-surface-container-high: #252b2b;
+  --md-sys-color-surface-container-highest: #2f3636;
+
+  --md-sys-color-on-surface: #feffff;
+  --md-sys-color-on-surface-variant: #e0f5f6;
+  --md-sys-color-outline: #d2e6e7;
+  --md-sys-color-outline-variant: #d2e6e7;
+
+  --md-sys-color-inverse-surface: #dce4e4;
+  --md-sys-color-inverse-on-surface: #2b3232;
+  --md-sys-color-inverse-primary: #00696e;
+
+  --md-sys-color-error: #f2b8b5;
+  --md-sys-color-on-error: #601410;
+  --md-sys-color-error-container: #8c1d18;
+  --md-sys-color-on-error-container: #f9dedc;
+
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-background: var(--md-sys-color-surface);
+  --md-sys-color-on-background: var(--md-sys-color-on-surface);
+}
