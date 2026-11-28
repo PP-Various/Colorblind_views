@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "色弱の方の視点をカメラ映像や端末内の画像で体験できるWebアプリ（完全端末内処理・PWA対応）",
+  "description": "色覚特性を持つ方の視点をカメラ映像や端末内の画像で体験できるWebアプリ（完全端末内処理・PWA対応）",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

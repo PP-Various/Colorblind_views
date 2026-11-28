@@ -19,7 +19,7 @@ export default defineConfig({
         name: 'Colorblind views - 色覚体験アプリ',
         short_name: 'Colorblind views',
         description:
-          '色弱（1型・2型・3型色覚）の方の視点をカメラ映像や端末内の画像でリアルタイム体験できるWebアプリ。すべての変換処理はブラウザ内で完結し、外部へ通信しません。',
+          '1型・2型・3型の色覚特性を持つ方の視点をカメラ映像や端末内の画像でリアルタイム体験できるWebアプリ。すべての変換処理はブラウザ内で完結し、外部へ通信しません。',
         lang: 'ja',
         dir: 'ltr',
         start_url: './',

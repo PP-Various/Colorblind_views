@@ -4,7 +4,7 @@
 
 # Colorblind views
 
-**色弱の方の視点を、カメラ映像や端末内の写真でリアルタイムに体験できる Web アプリ**
+**色覚特性を持つ方の視点を、カメラ映像や端末内の写真でリアルタイムに体験できる Web アプリ**
 
 [![アプリを開く](https://img.shields.io/badge/Webアプリを開く-colorblind--views.pages.dev-00696E?style=for-the-badge)](https://colorblind-views.pages.dev/)
 [![PWA対応](https://img.shields.io/badge/PWA-ホーム画面に追加可能-0B4F52?style=for-the-badge)](#スマホにアプリとして追加するpwa)

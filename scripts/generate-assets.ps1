@@ -172,7 +172,7 @@ function Save-OgImage([string]$filePath) {
     $onSecCont = New-Object System.Drawing.SolidBrush([System.Drawing.ColorTranslator]::FromHtml("#051F20"))
 
     $g.DrawString("Colorblind views", $titleFont, $onSurface, 296, 126)
-    $g.DrawString("色弱の視点をカメラ・画像でリアルタイム体験", $subFont, $primaryBrush, 298, 194)
+    $g.DrawString("色覚特性を持つ方の視点をカメラ・画像で体験", $subFont, $primaryBrush, 298, 194)
     $g.DrawString("1型 (P型) ・ 2型 (D型) ・ 3型 (T型) を比較シミュレーション", $bodyFont, $onSurfaceVar, 116, 314)
     $g.DrawString("すべての変換はブラウザ内で完結し、映像や画像は外部送信されません。", $bodyFont, $onSurfaceVar, 116, 354)
 
